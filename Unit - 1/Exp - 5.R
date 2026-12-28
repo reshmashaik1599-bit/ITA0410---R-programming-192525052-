@@ -1,0 +1,11 @@
+x<-c("10","20","30","abc")
+y<-as.numeric(x)
+print(y)
+print(is.na(y))
+a<-25
+b<-as.character(a)
+print(b)
+c<-as.logical(1)
+print(c)
+d<-as.numeric(TRUE)
+print(d)
