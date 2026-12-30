@@ -1,8 +1,0 @@
-x<-c(4,9,16,25)
-print(abs(-10))
-print(sqrt(x))
-print(round(12.567,2))
-print(ceiling(12.3))
-print(floor(12.8))
-print(log(10))
-print(exp(2))
