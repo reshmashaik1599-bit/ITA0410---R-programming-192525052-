@@ -1,8 +1,0 @@
-x<-c(10,20,30,40,50)
-print(x>25)
-print(x<30)
-print(x==20)
-print(x!=30)
-print(x>20&x<50)
-print(x<20|x>40)
-print(!(x>30))
