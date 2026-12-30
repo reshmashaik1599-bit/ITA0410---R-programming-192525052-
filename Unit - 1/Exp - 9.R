@@ -1,6 +1,0 @@
-x<-seq(1,10,by=2)
-print(x)
-y<-rep(5,4)
-print(y)
-z<-rep(c(1,2,3),2)
-print(z)
